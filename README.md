@@ -24,6 +24,7 @@
 | | Repository | Activity | Language |
 |---|---|---|---|
 | 🐍 | [climakitae](https://github.com/cal-adapt/climakitae) | 2 PRs | `Python`
+| 🐍 | [climakitaegui]() | activity | `Python`
 | 🔷 | [cal-adapt-de-website](https://github.com/cal-adapt/cal-adapt-de-website) | activity | `TypeScript`
 | 📓 | [cae-archives]() | activity | `Jupyter Notebook`
 | 🐍 | [cms-ecal-scales-and-smearings](https://github.com/neilSchroeder/cms-ecal-scales-and-smearings) | activity | `Python`
