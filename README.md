@@ -31,7 +31,7 @@
 | 📁 | [icechunk]() | activity | `Rust`
 | 📁 | [jupyterhub-tofu](https://github.com/Eagle-Rock-Analytics/jupyterhub-tofu) | activity | `HCL`
 
-<sub>Last updated: December 01, 2026</sub>
+<sub>Last updated: December 02, 2026</sub>
 <!--END_SECTION:contributions-->
 
 </td>
