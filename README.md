@@ -28,7 +28,6 @@
 | 🐍 | [climakitaegui](https://github.com/cal-adapt/climakitaegui) | activity | `Python`
 | 📓 | [cae-archives]() | activity | `Jupyter Notebook`
 | 🐍 | [cms-ecal-scales-and-smearings](https://github.com/neilSchroeder/cms-ecal-scales-and-smearings) | activity | `Python`
-| 📁 | [icechunk]() | activity | `Rust`
 | 📁 | [jupyterhub-tofu](https://github.com/Eagle-Rock-Analytics/jupyterhub-tofu) | activity | `HCL`
 
 <sub>Last updated: December 03, 2026</sub>
