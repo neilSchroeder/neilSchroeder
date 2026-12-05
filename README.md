@@ -30,7 +30,7 @@
 | 🐍 | [cms-ecal-scales-and-smearings](https://github.com/neilSchroeder/cms-ecal-scales-and-smearings) | activity | `Python`
 | 📁 | [jupyterhub-tofu](https://github.com/Eagle-Rock-Analytics/jupyterhub-tofu) | activity | `HCL`
 
-<sub>Last updated: December 04, 2026</sub>
+<sub>Last updated: December 05, 2026</sub>
 <!--END_SECTION:contributions-->
 
 </td>
