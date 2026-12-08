@@ -28,7 +28,6 @@
 | 🟨 | [nasa-werk-viewer](https://github.com/neilSchroeder/nasa-werk-viewer) | activity | `JavaScript`
 | 🐍 | [climakitaegui](https://github.com/cal-adapt/climakitaegui) | activity | `Python`
 | 📓 | [cae-archives]() | activity | `Jupyter Notebook`
-| 🐍 | [cms-ecal-scales-and-smearings](https://github.com/neilSchroeder/cms-ecal-scales-and-smearings) | activity | `Python`
 
 <sub>Last updated: December 08, 2026</sub>
 <!--END_SECTION:contributions-->
