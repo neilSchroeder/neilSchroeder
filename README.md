@@ -30,7 +30,7 @@
 | 🐍 | [climakitaegui](https://github.com/cal-adapt/climakitaegui) | activity | `Python`
 | 📓 | [cae-archives]() | activity | `Jupyter Notebook`
 
-<sub>Last updated: December 09, 2026</sub>
+<sub>Last updated: December 10, 2026</sub>
 <!--END_SECTION:contributions-->
 
 </td>
