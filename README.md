@@ -28,7 +28,6 @@
 | 🔷 | [cal-adapt-de-website]() | activity | `TypeScript`
 | 🟨 | [nasa-werk-viewer](https://github.com/neilSchroeder/nasa-werk-viewer) | activity | `JavaScript`
 | 🐍 | [climakitaegui](https://github.com/cal-adapt/climakitaegui) | activity | `Python`
-| 📓 | [cae-archives]() | activity | `Jupyter Notebook`
 
 <sub>Last updated: December 10, 2026</sub>
 <!--END_SECTION:contributions-->
