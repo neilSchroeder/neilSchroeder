@@ -50,6 +50,8 @@
 </tr>
 </table>
 
+<img src="https://algora.io/og/user/neilSchroeder" />
+
 ## ⚛️[Physics](https://www.sciencedirect.com/science/article/pii/S037026932030229X) ➡️ Data Science ➡️ [Climate Tech](https://analytics.cal-adapt.org/)🌎
 
 ### 🔭 **Currently:** 
