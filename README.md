@@ -24,15 +24,15 @@
 | | Repository | Activity | Language |
 |---|---|---|---|
 | 📊 | [vscode-theme-bladerunner](https://github.com/neilSchroeder/vscode-theme-bladerunner) | activity | `R`
+| 📁 | [neilSchroeder.github.io](https://github.com/neilSchroeder/neilSchroeder.github.io) | activity | `SCSS`
 | 🐍 | [climakitae](https://github.com/cal-adapt/climakitae) | 12 PRs | `Python`
 | 🔷 | [cal-adapt-de-website]() | activity | `TypeScript`
 | 📁 | [neilSchroeder](https://github.com/neilSchroeder/neilSchroeder) | activity |
 | 📁 | [jupyterhub-tofu](https://github.com/Eagle-Rock-Analytics/jupyterhub-tofu) | activity | `HCL`
 | 🐍 | [hdp-2.0](https://github.com/Eagle-Rock-Analytics/hdp-2.0) | activity | `Python`
 | 🟨 | [nasa-werk-viewer](https://github.com/neilSchroeder/nasa-werk-viewer) | activity | `JavaScript`
-| 🐍 | [climakitaegui](https://github.com/cal-adapt/climakitaegui) | activity | `Python`
 
-<sub>Last updated: December 27, 2026</sub>
+<sub>Last updated: December 28, 2026</sub>
 <!--END_SECTION:contributions-->
 
 </td>
