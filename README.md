@@ -32,7 +32,7 @@
 | 📁 | [jupyterhub-tofu](https://github.com/Eagle-Rock-Analytics/jupyterhub-tofu) | activity | `HCL`
 | 🐍 | [hdp-2.0](https://github.com/Eagle-Rock-Analytics/hdp-2.0) | activity | `Python`
 
-<sub>Last updated: January 01, 2027</sub>
+<sub>Last updated: January 02, 2027</sub>
 <!--END_SECTION:contributions-->
 
 </td>
